@@ -1,0 +1,181 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.webp">
+    <img alt="Yinglong Wu — M.Sc. Financial &amp; Insurance Mathematics at LMU Munich" src="assets/hero-light.webp" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/yinglongwu/"><strong>LinkedIn</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#quantitative-research">Quantitative Research</a>
+  &nbsp;·&nbsp;
+  <a href="#native-macos">Native macOS</a>
+  &nbsp;·&nbsp;
+  <a href="#browser-engineering">Browser Engineering</a>
+  &nbsp;·&nbsp;
+  <a href="#technical-stack">Technical Stack</a>
+</p>
+
+## Quantitative Research
+
+### [Asian Option Pricing & Hedging](https://github.com/yinglongwu0222/asian_option_project) · `M.Sc. Thesis · LMU Munich`
+
+<a href="https://github.com/yinglongwu0222/asian_option_project">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/asian-option-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/asian-option-light.webp">
+    <img alt="Three 3D surfaces from the LMU Munich master's thesis showing implied Asian option price, autograd Delta, and autograd Gamma manifolds" src="assets/asian-option-light.webp" width="100%">
+  </picture>
+</a>
+
+Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in Sobolev space *W*<sup>1,2</sup>) on scrambled Sobol quasi-Monte Carlo simulations and Broadie–Glasserman pathwise derivatives. Extracts smooth, arbitrage-free second-order Gamma via double automatic differentiation (`torch.autograd`) and establishes worst-case out-of-sample error bounds via Extreme Value Theory.
+
+`~3,000× speedup (15 ms / 10k queries)` · `Price R² > 0.9998` · `Delta R² > 0.9993` · `EVT L∞ ≈ 0.0087`
+
+[View repository →](https://github.com/yinglongwu0222/asian_option_project) &nbsp;·&nbsp; [Explore thesis figures →](https://github.com/yinglongwu0222/asian_option_project/tree/main/figures)
+
+<br>
+
+<table>
+<tr>
+<td width="38%" valign="middle">
+  <a href="https://github.com/yinglongwu0222/Bankruptcy">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/bankruptcy-roc-dark.webp">
+      <source media="(prefers-color-scheme: light)" srcset="assets/bankruptcy-roc-light.webp">
+      <img alt="ROC curve from the Corporate Bankruptcy Prediction project" src="assets/bankruptcy-roc-light.webp" width="100%">
+    </picture>
+  </a>
+</td>
+<td width="62%" valign="middle">
+  <h3><a href="https://github.com/yinglongwu0222/Bankruptcy">Corporate Bankruptcy Prediction</a></h3>
+  <p>Zero-leakage actuarial ML pipeline over 6,819 companies (96 financial ratios, 3.2% default rate) combining stateful Pearson &amp; recursive VIF denoising inside Stratified 5-Fold CV. Rigorously contrasts data-level <code>SMOTEENN</code> resampling against a custom-derived asymmetric log-loss (gradient &amp; Hessian) in XGBoost.</p>
+  <p><code>0.936 5-Fold AUC</code> · <code>0.818 Recall</code> · <code>0.409 F1</code> · <code>XGBoost</code></p>
+  <a href="https://github.com/yinglongwu0222/Bankruptcy">View repository →</a>
+</td>
+</tr>
+</table>
+
+## Native macOS
+
+<table>
+<tr>
+<td width="45%" valign="middle">
+  <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">
+    <img src="assets/hongguo-mac.webp" alt="Hongguo Manju Mac Client — SwiftUI, Metal scaling, 48 kHz direct audio, and episode drawer" width="100%">
+  </a>
+</td>
+<td width="55%" valign="middle">
+  <h3><a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">Hongguo Manju Mac Client</a> <sub>红果漫剧</sub></h3>
+  <p>Native Apple Silicon (<code>macOS 14+</code>) desktop client wrapping an isolated local AOSP 14 ARM64 runtime with a SwiftUI, Metal, gRPC, and AVFoundation layer — delivering sharp 1080p/2K Metal scaling, direct 48 kHz stereo mixing, trackpad episode swiping, and automatic landscape fullscreen.</p>
+  <p><code>v3.5.0</code> · <code>Swift 6</code> · <code>SwiftUI</code> · <code>Metal</code> · <code>AVFoundation</code></p>
+  <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">View repository →</a> &nbsp;·&nbsp; <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac/releases/latest">Latest release (.dmg) →</a>
+</td>
+</tr>
+</table>
+
+## Browser Engineering
+
+> Zero-dependency, 100% local, CSP &amp; Trusted Types–safe pure-DOM browser engines.
+
+<table>
+<tr>
+<td width="45%" valign="middle">
+  <a href="https://github.com/yinglongwu0222/linkedin-ultimate-exporter">
+    <img src="assets/linkedin-exporter.webp" alt="LinkedIn Ultimate Exporter — Dual-stack SDUI + Voyager fusion to Vector PDF, Markdown, JSON, and AI Dossier Vault" width="100%">
+  </a>
+</td>
+<td width="55%" valign="middle">
+  <h3><a href="https://github.com/yinglongwu0222/linkedin-ultimate-exporter">LinkedIn Ultimate Exporter</a></h3>
+  <p>AI-ready LinkedIn profile and job intelligence suite fusing LinkedIn's new SDUI/PVS and classic Voyager pipelines into clean single-column vector PDFs, YAML-frontmatter Markdown, typed JSON, career analytics, and a multi-dossier local vault tailored for LLM workflows.</p>
+  <p><code>v2.0.1</code> · <code>SDUI + Voyager</code> · <code>PDF / MD / JSON</code> · <code>Local</code></p>
+  <a href="https://github.com/yinglongwu0222/linkedin-ultimate-exporter">View repository →</a> &nbsp;·&nbsp; <a href="https://github.com/yinglongwu0222/linkedin-ultimate-exporter/releases/latest">Latest release →</a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/yinglongwu0222/youtube-ultimate-suite">
+    <img src="assets/youtube-suite.webp" alt="YouTube Ultimate Suite — Fixed 3–8 column grid, original audio verification, and native feedback" width="100%">
+  </a>
+  <br><br>
+  <strong><a href="https://github.com/yinglongwu0222/youtube-ultimate-suite">YouTube Ultimate Suite</a></strong> &nbsp;<code>v1.1.0</code>
+  <br>
+  Fixed 3–8 column zero-drop grid, zero-hole Shorts/Movies/Ads purification, 4-tier original-audio verification against AI auto-dubbing, and native feedback with <code>Ctrl+Z</code> multi-undo.
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/yinglongwu0222/focuskeeper-ultimate">
+    <img src="assets/focuskeeper.webp" alt="FocusKeeper Ultimate — 0ms zero-flicker attention firewall, Pomodoro, and Deep Focus Lock" width="100%">
+  </a>
+  <br><br>
+  <strong><a href="https://github.com/yinglongwu0222/focuskeeper-ultimate">FocusKeeper Ultimate</a></strong> &nbsp;<code>v4.1.0</code>
+  <br>
+  <code>0ms</code> zero-flicker attention firewall with 5 action modes (Block, One Sec, Quota, Redirect, Grayscale), visual element picker, Pomodoro timer, and irrevocable Deep Focus Lock.
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/yinglongwu0222/x-ultimate-quick-block">
+    <img src="assets/x-quick-block.webp" alt="X Ultimate Quick Block — Dual-stack xweb and rweb native one-click block and undo engine" width="100%">
+  </a>
+  <br><br>
+  <strong><a href="https://github.com/yinglongwu0222/x-ultimate-quick-block">X Ultimate Quick Block</a></strong> &nbsp;<code>v2.0.0</code>
+  <br>
+  Dual-stack <code>xweb</code> (XDS) and classic <code>rweb</code> native one-click block &amp; mute engine with ~100ms zero-flicker confirmation, Following Guard, global i18n, and <code>Alt+Z</code> true undo.
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/yinglongwu0222/bilibili-ultimate-purifier">
+    <img src="assets/bilibili-purifier.webp" alt="Bilibili Ultimate Purifier — 5-layer zero-duplicate recommendation engine and WBI refill" width="100%">
+  </a>
+  <br><br>
+  <strong><a href="https://github.com/yinglongwu0222/bilibili-ultimate-purifier">Bilibili Ultimate Purifier</a></strong> &nbsp;<code>v7.0.0</code>
+  <br>
+  Five-layer zero-duplicate recommendation engine with pure-JS WBI true-pagination refill, duration/view thresholds, and native negative feedback bypassing the 1,000-slot blocklist limit.
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/yinglongwu0222/manhuagui-ultimate-reader">
+    <img src="assets/manhuagui-reader.webp" alt="Manhuagui Ultimate Reader — Isolated Shadow DOM 4-in-1 comic reader and 2.6x optical magnifier" width="100%">
+  </a>
+  <br><br>
+  <strong><a href="https://github.com/yinglongwu0222/manhuagui-ultimate-reader">Manhuagui Ultimate Reader</a></strong> &nbsp;<code>v5.0.0</code>
+  <br>
+  Isolated Shadow DOM comic reader with 4-in-1 layouts (scroll, single, RTL double-page), <code>2.6×</code> optical magnifier, scan contrast sharpening, instant chapter jumping, and lossless archive download.
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/yinglongwu0222/boss-ultimate-quick-apply">
+    <img src="assets/boss-apply.webp" alt="BOSS直聘 Quick Apply — Zero-flicker native apply flow, auto-advance, and multi-round cruise" width="100%">
+  </a>
+  <br><br>
+  <strong><a href="https://github.com/yinglongwu0222/boss-ultimate-quick-apply">BOSS直聘 Quick Apply</a></strong> &nbsp;<code>v2.1.9</code>
+  <br>
+  Zero-flicker native apply acceleration that silently dismisses confirmation modals, auto-advances across listings, skips inactive recruiters, and supports human-paced multi-round cruising.
+</td>
+</tr>
+</table>
+
+## Technical Stack
+
+| Domain | Core Technologies & Methods |
+| :--- | :--- |
+| **Quantitative Finance** | Stochastic Calculus · Derivatives Pricing & Greeks · Scrambled Sobol QMC · Extreme Value Theory · Actuarial Risk Modeling |
+| **Machine Learning & Data** | Python · PyTorch (`torch.autograd`, Differential ML) · XGBoost (Custom Objectives) · scikit-learn · NumPy · SciPy · pandas |
+| **Native & Systems** | Swift 6 · SwiftUI · Metal · AVFoundation · gRPC · C · Shell |
+| **Browser Engineering** | Modern JavaScript · Pure DOM & Shadow DOM · Trusted Types / CSP-Safe Architecture · Dual-Stack SPA & API Interception |
+
+<br>
+
+<p align="center">
+  <sub>Munich, Germany · Open to Quantitative Research, Quant Development &amp; AI Algorithm Engineering roles · <a href="https://www.linkedin.com/in/yinglongwu/">Connect on LinkedIn →</a></sub>
+</p>
