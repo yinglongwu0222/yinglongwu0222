@@ -69,8 +69,8 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
 </td>
 <td width="55%" valign="middle">
   <h3><a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">Hongguo Manju Mac Client</a> <sub>红果漫剧</sub></h3>
-  <p>Native Apple Silicon (<code>macOS 14+</code>) desktop client wrapping an isolated local AOSP 14 ARM64 runtime with a SwiftUI, Metal, gRPC, and AVFoundation layer — delivering sharp 1080p/2K Metal scaling, direct 48 kHz stereo mixing, trackpad episode swiping, and automatic landscape fullscreen.</p>
-  <p><code>v3.5.0</code> · <code>Swift 6</code> · <code>SwiftUI</code> · <code>Metal</code> · <code>AVFoundation</code></p>
+  <p>Native Apple Silicon (<code>macOS 14+</code>) desktop client wrapping an isolated local AOSP 14 ARM64 runtime with a SwiftUI, Metal, gRPC, and AVFoundation layer — delivering sharp 1080p/2K Metal scaling, direct 48 kHz stereo mixing, native macOS IME, trackpad episode swiping, and automatic landscape fullscreen.</p>
+  <p><code>v3.5.1</code> · <code>Swift 6</code> · <code>SwiftUI</code> · <code>Metal</code> · <code>AVFoundation</code></p>
   <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">View repository →</a> &nbsp;·&nbsp; <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac/releases/latest">Latest release (.dmg) →</a>
 </td>
 </tr>
@@ -177,5 +177,5 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
 <br>
 
 <p align="center">
-  <sub>Munich, Germany · Open to Quantitative Research, Quant Development &amp; AI Algorithm Engineering roles · <a href="https://www.linkedin.com/in/yinglongwu/">Connect on LinkedIn →</a></sub>
+  <sub>Munich, Germany · Open to Quantitative Finance, Data &amp; Risk Analytics, Trading Operations, and AI Workflow Engineering roles · <a href="https://www.linkedin.com/in/yinglongwu/">Connect on LinkedIn →</a></sub>
 </p>
