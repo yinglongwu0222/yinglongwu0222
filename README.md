@@ -83,7 +83,7 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
 <td width="55%" valign="middle">
   <h3><a href="https://github.com/yinglongwu0222/swiftclick-ultimate-mac">SwiftClick</a> <sub>Apple Silicon Auto-Clicker</sub></h3>
   <p>Minimalist native Apple Silicon (<code>macOS 14+</code>) menu-bar auto-clicker engineered with pure Swift 6, CoreGraphics, and Carbon hotkeys — featuring a 24 MHz Mach hybrid scheduler (up to 1,000 CPS), Toggle &amp; Hold modes, multi-display crosshair picker, embedded 3-button Test Pad, and triple runaway failsafes.</p>
-  <p><code>v1.0.0</code> · <code>Swift 6</code> · <code>SwiftUI</code> · <code>CoreGraphics</code> · <code>Zero Deps</code></p>
+  <p><code>v1.0.1</code> · <code>Swift 6</code> · <code>SwiftUI</code> · <code>CoreGraphics</code> · <code>Zero Deps</code></p>
   <a href="https://github.com/yinglongwu0222/swiftclick-ultimate-mac">View repository →</a> &nbsp;·&nbsp; <a href="https://github.com/yinglongwu0222/swiftclick-ultimate-mac/releases/latest">Latest release (.dmg) →</a>
 </td>
 </tr>
