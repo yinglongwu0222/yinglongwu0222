@@ -63,19 +63,6 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
 <table>
 <tr>
 <td width="45%" valign="middle">
-  <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">
-    <img src="assets/hongguo-mac.webp" alt="Hongguo Manju Mac Client — SwiftUI, Metal scaling, 48 kHz direct audio, and episode drawer" width="100%">
-  </a>
-</td>
-<td width="55%" valign="middle">
-  <h3><a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">Hongguo Manju Mac Client</a> <sub>红果漫剧</sub></h3>
-  <p>Native Apple Silicon (<code>macOS 14+</code>) desktop client wrapping an isolated local AOSP 14 ARM64 runtime with a SwiftUI, Metal, gRPC, and AVFoundation layer — delivering sharp 1080p/2K Metal scaling, direct 48 kHz stereo mixing, native macOS IME, trackpad episode swiping, and automatic landscape fullscreen.</p>
-  <p><code>v3.5.1</code> · <code>Swift 6</code> · <code>SwiftUI</code> · <code>Metal</code> · <code>AVFoundation</code></p>
-  <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">View repository →</a> &nbsp;·&nbsp; <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac/releases/latest">Latest release (.dmg) →</a>
-</td>
-</tr>
-<tr>
-<td width="45%" valign="middle">
   <a href="https://github.com/yinglongwu0222/swiftclip-ultimate-mac">
     <img src="assets/swiftclip-mac.webp" alt="SwiftClip — Minimalist Apple Silicon clipboard manager with non-activating HUD, custom categories, Vision OCR, and iCloud CRDT sync" width="100%">
   </a>
@@ -98,6 +85,19 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
   <p>Minimalist native Apple Silicon (<code>macOS 14+</code>) menu-bar auto-clicker engineered with pure Swift 6, CoreGraphics, and Carbon hotkeys — featuring a 24 MHz Mach hybrid scheduler (up to 1,000 CPS), Toggle &amp; Hold modes, multi-display crosshair picker, embedded 3-button Test Pad, and triple runaway failsafes.</p>
   <p><code>v1.0.1</code> · <code>Swift 6</code> · <code>SwiftUI</code> · <code>CoreGraphics</code> · <code>Zero Deps</code></p>
   <a href="https://github.com/yinglongwu0222/swiftclick-ultimate-mac">View repository →</a> &nbsp;·&nbsp; <a href="https://github.com/yinglongwu0222/swiftclick-ultimate-mac/releases/latest">Latest release (.dmg) →</a>
+</td>
+</tr>
+<tr>
+<td width="45%" valign="middle">
+  <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">
+    <img src="assets/hongguo-mac.webp" alt="Hongguo Manju Mac Client — SwiftUI, Metal scaling, 48 kHz direct audio, and episode drawer" width="100%">
+  </a>
+</td>
+<td width="55%" valign="middle">
+  <h3><a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">Hongguo Manju Mac Client</a> <sub>红果漫剧</sub></h3>
+  <p>Native Apple Silicon (<code>macOS 14+</code>) desktop client wrapping an isolated local AOSP 14 ARM64 runtime with a SwiftUI, Metal, gRPC, and AVFoundation layer — delivering sharp 1080p/2K Metal scaling, direct 48 kHz stereo mixing, native macOS IME, trackpad episode swiping, and automatic landscape fullscreen.</p>
+  <p><code>v3.5.1</code> · <code>Swift 6</code> · <code>SwiftUI</code> · <code>Metal</code> · <code>AVFoundation</code></p>
+  <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">View repository →</a> &nbsp;·&nbsp; <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac/releases/latest">Latest release (.dmg) →</a>
 </td>
 </tr>
 </table>
@@ -125,15 +125,6 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/yinglongwu0222/youtube-ultimate-suite">
-    <img src="assets/youtube-suite.webp" alt="YouTube Ultimate Suite — Fixed 3–8 column grid, original audio verification, and native feedback" width="100%">
-  </a>
-  <br><br>
-  <strong><a href="https://github.com/yinglongwu0222/youtube-ultimate-suite">YouTube Ultimate Suite</a></strong> &nbsp;<code>v1.2.0</code>
-  <br>
-  Fixed 3–8 column zero-drop grid, zero-hole Shorts/Movies/Ads purification, 4-tier original-audio verification against AI auto-dubbing, and native feedback with <code>Ctrl+Z</code> multi-undo.
-</td>
-<td width="50%" valign="top">
   <a href="https://github.com/yinglongwu0222/focuskeeper-ultimate">
     <img src="assets/focuskeeper.webp" alt="FocusKeeper Ultimate — 0ms zero-flicker attention firewall, Pomodoro, and Deep Focus Lock" width="100%">
   </a>
@@ -141,6 +132,15 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
   <strong><a href="https://github.com/yinglongwu0222/focuskeeper-ultimate">FocusKeeper Ultimate</a></strong> &nbsp;<code>v4.2.0</code>
   <br>
   <code>0ms</code> zero-flicker attention firewall with 5 action modes (Block, One Sec, Quota, Redirect, Grayscale), visual element picker, Pomodoro timer, and irrevocable Deep Focus Lock.
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/yinglongwu0222/youtube-ultimate-suite">
+    <img src="assets/youtube-suite.webp" alt="YouTube Ultimate Suite — Fixed 3–8 column grid, original audio verification, and native feedback" width="100%">
+  </a>
+  <br><br>
+  <strong><a href="https://github.com/yinglongwu0222/youtube-ultimate-suite">YouTube Ultimate Suite</a></strong> &nbsp;<code>v1.2.0</code>
+  <br>
+  Fixed 3–8 column zero-drop grid, zero-hole Shorts/Movies/Ads purification, 4-tier original-audio verification against AI auto-dubbing, and native feedback with <code>Ctrl+Z</code> multi-undo.
 </td>
 </tr>
 </table>
@@ -181,12 +181,12 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/yinglongwu0222/boss-ultimate-quick-apply">
-    <img src="assets/boss-apply.webp" alt="BOSS直聘 Quick Apply — Zero-flicker native apply flow, auto-advance, and multi-round cruise" width="100%">
+    <img src="assets/boss-apply.webp" alt="BOSS直聘 Workflow Helper — Zero-flicker modal suppression, keyboard navigation, and local application ledger" width="100%">
   </a>
   <br><br>
-  <strong><a href="https://github.com/yinglongwu0222/boss-ultimate-quick-apply">BOSS直聘 Quick Apply</a></strong> &nbsp;<code>v2.2.0</code>
+  <strong><a href="https://github.com/yinglongwu0222/boss-ultimate-quick-apply">BOSS直聘 Workflow Helper</a></strong> &nbsp;<code>v2.2.0</code>
   <br>
-  Zero-flicker native apply acceleration that silently dismisses confirmation modals, auto-advances across listings, skips inactive recruiters, and supports human-paced multi-round cruising.
+  Zero-flicker SPA workflow utility that suppresses repetitive confirmation modals, streamlines keyboard list navigation, filters inactive listings, and maintains a local application ledger.
 </td>
 </tr>
 </table>
