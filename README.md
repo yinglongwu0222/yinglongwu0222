@@ -51,8 +51,8 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
 </td>
 <td width="62%" valign="middle">
   <h3><a href="https://github.com/yinglongwu0222/Bankruptcy">Corporate Bankruptcy Prediction</a></h3>
-  <p>Zero-leakage actuarial ML pipeline over 6,819 companies (96 financial ratios, 3.2% default rate) combining stateful Pearson &amp; recursive VIF denoising inside Stratified 5-Fold CV. Rigorously contrasts data-level <code>SMOTEENN</code> resampling against a custom-derived asymmetric log-loss (gradient &amp; Hessian) in XGBoost.</p>
-  <p><code>0.936 5-Fold AUC</code> · <code>0.818 Recall</code> · <code>0.409 F1</code> · <code>XGBoost</code></p>
+  <p>Zero-leakage actuarial ML pipeline over 6,819 companies (95 financial ratios, 3.23% default rate) combining train-fold 1%/99% winsorization and stateful Pearson &amp; recursive VIF denoising inside Stratified 5-Fold CV. Contrasts data-level <code>SMOTEENN</code> resampling against custom asymmetric log-loss XGBoost (gradient &amp; Hessian) with hold-out SHAP explainability.</p>
+  <p><code>0.937 5-Fold AUC</code> · <code>0.789 Recall</code> · <code>0.417 F1</code> · <code>0.494 Test F1</code> · <code>SHAP</code></p>
   <a href="https://github.com/yinglongwu0222/Bankruptcy">View repository →</a>
 </td>
 </tr>
@@ -83,7 +83,7 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
 <td width="55%" valign="middle">
   <h3><a href="https://github.com/yinglongwu0222/swiftclip-ultimate-mac">SwiftClip</a> <sub>Apple Silicon Clipboard Manager</sub></h3>
   <p>Minimalist native Apple Silicon (<code>macOS 14+</code>) menu-bar clipboard manager built with pure Swift 6, AppKit, and SwiftUI — featuring a zero-blur <code>.nonactivatingPanel</code> HUD (<code>⌃C</code>), custom categories, conflict-free atomic JSON + CRDT iCloud Drive sync, Vision OCR, sequential Paste Queue, and automatic password-manager privacy filtering.</p>
-  <p><code>v1.1.1</code> · <code>Swift 6</code> · <code>AppKit</code> · <code>iCloud CRDT</code> · <code>Zero Deps</code></p>
+  <p><code>v1.2.1</code> · <code>Swift 6</code> · <code>AppKit</code> · <code>iCloud CRDT</code> · <code>Zero Deps</code></p>
   <a href="https://github.com/yinglongwu0222/swiftclip-ultimate-mac">View repository →</a> &nbsp;·&nbsp; <a href="https://github.com/yinglongwu0222/swiftclip-ultimate-mac/releases/latest">Latest release (.dmg) →</a>
 </td>
 </tr>
@@ -196,7 +196,7 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
 | Domain | Core Technologies & Methods |
 | :--- | :--- |
 | **Quantitative Finance** | Stochastic Calculus · Derivatives Pricing & Greeks · Scrambled Sobol QMC · Extreme Value Theory · Actuarial Risk Modeling |
-| **Machine Learning & Data** | Python · PyTorch (`torch.autograd`, Differential ML) · XGBoost (Custom Objectives) · scikit-learn · NumPy · SciPy · pandas |
+| **Machine Learning & Data** | Python · PyTorch (`torch.autograd`, Differential ML) · XGBoost (Custom Objectives) · SHAP · scikit-learn · NumPy · SciPy · pandas |
 | **Native & Systems** | Swift 6 · AppKit · SwiftUI · Metal · AVFoundation · gRPC · C · Shell |
 | **Browser Engineering** | Modern JavaScript · Pure DOM & Shadow DOM · Trusted Types / CSP-Safe Architecture · Dual-Stack SPA & API Interception |
 
