@@ -68,9 +68,9 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
   </a>
 </td>
 <td width="55%" valign="middle">
-  <h3><a href="https://github.com/yinglongwu0222/swiftclip-ultimate-mac">SwiftClip</a> <sub>Apple Silicon Clipboard Manager</sub></h3>
+  <h3><a href="https://github.com/yinglongwu0222/swiftclip-ultimate-mac">SwiftClip</a> &nbsp;<a href="https://github.com/yinglongwu0222/swiftclip-ultimate-mac/releases/latest"><img src="https://img.shields.io/github/v/release/yinglongwu0222/swiftclip-ultimate-mac?style=flat-square&amp;label=&amp;color=57606a" alt="SwiftClip latest release" align="absmiddle"></a><br><sub>Apple Silicon Clipboard Manager</sub></h3>
   <p>Minimalist native Apple Silicon (<code>macOS 14+</code>) menu-bar clipboard manager built with pure Swift 6, AppKit, and SwiftUI — featuring a zero-blur <code>.nonactivatingPanel</code> HUD (<code>⌃C</code>), custom categories, conflict-free atomic JSON + CRDT iCloud Drive sync, Vision OCR, sequential Paste Queue, and automatic password-manager privacy filtering.</p>
-  <p><code>v1.2.1</code> · <code>Swift 6</code> · <code>AppKit</code> · <code>iCloud CRDT</code> · <code>Zero Deps</code></p>
+  <p><code>Swift 6</code> · <code>AppKit</code> · <code>iCloud CRDT</code> · <code>Vision OCR</code> · <code>Zero Deps</code></p>
   <a href="https://github.com/yinglongwu0222/swiftclip-ultimate-mac">View repository →</a> &nbsp;·&nbsp; <a href="https://github.com/yinglongwu0222/swiftclip-ultimate-mac/releases/latest">Latest release (.dmg) →</a>
 </td>
 </tr>
@@ -81,22 +81,22 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
   </a>
 </td>
 <td width="55%" valign="middle">
-  <h3><a href="https://github.com/yinglongwu0222/swiftclick-ultimate-mac">SwiftClick</a> <sub>Apple Silicon Auto-Clicker</sub></h3>
+  <h3><a href="https://github.com/yinglongwu0222/swiftclick-ultimate-mac">SwiftClick</a> &nbsp;<a href="https://github.com/yinglongwu0222/swiftclick-ultimate-mac/releases/latest"><img src="https://img.shields.io/github/v/release/yinglongwu0222/swiftclick-ultimate-mac?style=flat-square&amp;label=&amp;color=57606a" alt="SwiftClick latest release" align="absmiddle"></a><br><sub>Apple Silicon Auto-Clicker</sub></h3>
   <p>Minimalist native Apple Silicon (<code>macOS 14+</code>) menu-bar auto-clicker engineered with pure Swift 6, CoreGraphics, and Carbon hotkeys — featuring a 24 MHz Mach hybrid scheduler (up to 1,000 CPS), Toggle &amp; Hold modes, multi-display crosshair picker, embedded 3-button Test Pad, and triple runaway failsafes.</p>
-  <p><code>v1.0.1</code> · <code>Swift 6</code> · <code>SwiftUI</code> · <code>CoreGraphics</code> · <code>Zero Deps</code></p>
+  <p><code>Swift 6</code> · <code>SwiftUI</code> · <code>CoreGraphics</code> · <code>Mach Timing</code> · <code>Zero Deps</code></p>
   <a href="https://github.com/yinglongwu0222/swiftclick-ultimate-mac">View repository →</a> &nbsp;·&nbsp; <a href="https://github.com/yinglongwu0222/swiftclick-ultimate-mac/releases/latest">Latest release (.dmg) →</a>
 </td>
 </tr>
 <tr>
 <td width="45%" valign="middle">
   <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">
-    <img src="assets/hongguo-mac.webp" alt="Hongguo Manju Mac Client — SwiftUI, Metal scaling, 48 kHz direct audio, and episode drawer" width="100%">
+    <img src="assets/hongguo-mac.webp" alt="Hongguo Manju Mac Client — SwiftUI, 10-bit MetalFX neural super-resolution, 48 kHz direct audio, and episode drawer" width="100%">
   </a>
 </td>
 <td width="55%" valign="middle">
-  <h3><a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">Hongguo Manju Mac Client</a> <sub>红果漫剧</sub></h3>
-  <p>Native Apple Silicon (<code>macOS 14+</code>) desktop client wrapping an isolated local AOSP 14 ARM64 runtime with a SwiftUI, Metal, gRPC, and AVFoundation layer — delivering sharp 1080p/2K Metal scaling, direct 48 kHz stereo mixing, native macOS IME, trackpad episode swiping, and automatic landscape fullscreen.</p>
-  <p><code>v3.5.1</code> · <code>Swift 6</code> · <code>SwiftUI</code> · <code>Metal</code> · <code>AVFoundation</code></p>
+  <h3><a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">Hongguo Manju Mac Client</a> &nbsp;<a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac/releases/latest"><img src="https://img.shields.io/github/v/release/yinglongwu0222/hongguo-manju-ultimate-mac?style=flat-square&amp;label=&amp;color=57606a" alt="Hongguo Manju Mac Client latest release" align="absmiddle"></a><br><sub>红果漫剧</sub></h3>
+  <p>Native Apple Silicon (<code>macOS 14+</code>) desktop client wrapping an isolated local AOSP 14 ARM64 runtime with a SwiftUI, MetalFX, gRPC, and AVFoundation layer — delivering 10-bit MetalFX neural super-resolution, direct 48 kHz stereo mixing, native macOS IME, trackpad episode swiping, and smart landscape fullscreen.</p>
+  <p><code>Swift 6</code> · <code>SwiftUI</code> · <code>MetalFX</code> · <code>AVFoundation</code> · <code>gRPC</code></p>
   <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac">View repository →</a> &nbsp;·&nbsp; <a href="https://github.com/yinglongwu0222/hongguo-manju-ultimate-mac/releases/latest">Latest release (.dmg) →</a>
 </td>
 </tr>
@@ -114,9 +114,9 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
   </a>
 </td>
 <td width="55%" valign="middle">
-  <h3><a href="https://github.com/yinglongwu0222/linkedin-ultimate-exporter">LinkedIn Ultimate Exporter</a></h3>
+  <h3><a href="https://github.com/yinglongwu0222/linkedin-ultimate-exporter">LinkedIn Ultimate Exporter</a> &nbsp;<a href="https://github.com/yinglongwu0222/linkedin-ultimate-exporter/releases/latest"><img src="https://img.shields.io/github/v/release/yinglongwu0222/linkedin-ultimate-exporter?style=flat-square&amp;label=&amp;color=57606a" alt="LinkedIn Ultimate Exporter latest release" align="absmiddle"></a></h3>
   <p>AI-ready LinkedIn profile and job intelligence suite fusing LinkedIn's new SDUI/PVS and classic Voyager pipelines into clean single-column vector PDFs, YAML-frontmatter Markdown, typed JSON, career analytics, and a multi-dossier local vault tailored for LLM workflows.</p>
-  <p><code>v2.1.1</code> · <code>SDUI + Voyager</code> · <code>PDF / MD / JSON</code> · <code>Local</code></p>
+  <p><code>SDUI + Voyager</code> · <code>PDF / MD / JSON</code> · <code>EN/ZH</code> · <code>Local</code></p>
   <a href="https://github.com/yinglongwu0222/linkedin-ultimate-exporter">View repository →</a> &nbsp;·&nbsp; <a href="https://github.com/yinglongwu0222/linkedin-ultimate-exporter/releases/latest">Latest release →</a>
 </td>
 </tr>
@@ -129,7 +129,7 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
     <img src="assets/focuskeeper.webp" alt="FocusKeeper Ultimate — 0ms zero-flicker attention firewall, Pomodoro, and Deep Focus Lock" width="100%">
   </a>
   <br><br>
-  <strong><a href="https://github.com/yinglongwu0222/focuskeeper-ultimate">FocusKeeper Ultimate</a></strong> &nbsp;<code>v4.2.0</code>
+  <strong><a href="https://github.com/yinglongwu0222/focuskeeper-ultimate">FocusKeeper Ultimate</a></strong> &nbsp;<a href="https://github.com/yinglongwu0222/focuskeeper-ultimate/releases/latest"><img src="https://img.shields.io/github/v/release/yinglongwu0222/focuskeeper-ultimate?style=flat-square&amp;label=&amp;color=57606a" alt="FocusKeeper Ultimate latest release" align="absmiddle"></a>
   <br>
   <code>0ms</code> zero-flicker attention firewall with 5 action modes (Block, One Sec, Quota, Redirect, Grayscale), visual element picker, Pomodoro timer, and irrevocable Deep Focus Lock.
 </td>
@@ -138,7 +138,7 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
     <img src="assets/youtube-suite.webp" alt="YouTube Ultimate Suite — Fixed 3–8 column grid, original audio verification, and native feedback" width="100%">
   </a>
   <br><br>
-  <strong><a href="https://github.com/yinglongwu0222/youtube-ultimate-suite">YouTube Ultimate Suite</a></strong> &nbsp;<code>v1.2.0</code>
+  <strong><a href="https://github.com/yinglongwu0222/youtube-ultimate-suite">YouTube Ultimate Suite</a></strong> &nbsp;<a href="https://github.com/yinglongwu0222/youtube-ultimate-suite/releases/latest"><img src="https://img.shields.io/github/v/release/yinglongwu0222/youtube-ultimate-suite?style=flat-square&amp;label=&amp;color=57606a" alt="YouTube Ultimate Suite latest release" align="absmiddle"></a>
   <br>
   Fixed 3–8 column zero-drop grid, zero-hole Shorts/Movies/Ads purification, 4-tier original-audio verification against AI auto-dubbing, and native feedback with <code>Ctrl+Z</code> multi-undo.
 </td>
@@ -152,7 +152,7 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
     <img src="assets/x-quick-block.webp" alt="X Ultimate Quick Block — Dual-stack xweb and rweb native one-click block and undo engine" width="100%">
   </a>
   <br><br>
-  <strong><a href="https://github.com/yinglongwu0222/x-ultimate-quick-block">X Ultimate Quick Block</a></strong> &nbsp;<code>v2.1.1</code>
+  <strong><a href="https://github.com/yinglongwu0222/x-ultimate-quick-block">X Ultimate Quick Block</a></strong> &nbsp;<a href="https://github.com/yinglongwu0222/x-ultimate-quick-block/releases/latest"><img src="https://img.shields.io/github/v/release/yinglongwu0222/x-ultimate-quick-block?style=flat-square&amp;label=&amp;color=57606a" alt="X Ultimate Quick Block latest release" align="absmiddle"></a>
   <br>
   Dual-stack <code>xweb</code> (XDS) and classic <code>rweb</code> native one-click block &amp; mute engine with ~100ms zero-flicker confirmation, Following Guard, global i18n, and <code>Alt+Z</code> true undo.
 </td>
@@ -161,7 +161,7 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
     <img src="assets/bilibili-purifier.webp" alt="Bilibili Ultimate Purifier — 5-layer zero-duplicate recommendation engine and WBI refill" width="100%">
   </a>
   <br><br>
-  <strong><a href="https://github.com/yinglongwu0222/bilibili-ultimate-purifier">Bilibili Ultimate Purifier</a></strong> &nbsp;<code>v7.1.0</code>
+  <strong><a href="https://github.com/yinglongwu0222/bilibili-ultimate-purifier">Bilibili Ultimate Purifier</a></strong> &nbsp;<a href="https://github.com/yinglongwu0222/bilibili-ultimate-purifier/releases/latest"><img src="https://img.shields.io/github/v/release/yinglongwu0222/bilibili-ultimate-purifier?style=flat-square&amp;label=&amp;color=57606a" alt="Bilibili Ultimate Purifier latest release" align="absmiddle"></a>
   <br>
   Five-layer zero-duplicate recommendation engine with pure-JS WBI true-pagination refill, duration/view thresholds, and native negative feedback bypassing the 1,000-slot blocklist limit.
 </td>
@@ -175,7 +175,7 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
     <img src="assets/manhuagui-reader.webp" alt="Manhuagui Ultimate Reader — Isolated Shadow DOM 4-in-1 comic reader and 2.6x optical magnifier" width="100%">
   </a>
   <br><br>
-  <strong><a href="https://github.com/yinglongwu0222/manhuagui-ultimate-reader">Manhuagui Ultimate Reader</a></strong> &nbsp;<code>v5.1.0</code>
+  <strong><a href="https://github.com/yinglongwu0222/manhuagui-ultimate-reader">Manhuagui Ultimate Reader</a></strong> &nbsp;<a href="https://github.com/yinglongwu0222/manhuagui-ultimate-reader/releases/latest"><img src="https://img.shields.io/github/v/release/yinglongwu0222/manhuagui-ultimate-reader?style=flat-square&amp;label=&amp;color=57606a" alt="Manhuagui Ultimate Reader latest release" align="absmiddle"></a>
   <br>
   Isolated Shadow DOM comic reader with 4-in-1 layouts (scroll, single, RTL double-page), <code>2.6×</code> optical magnifier, scan contrast sharpening, instant chapter jumping, and lossless archive download.
 </td>
@@ -184,7 +184,7 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
     <img src="assets/boss-apply.webp" alt="BOSS直聘 Workflow Helper — Zero-flicker modal suppression, keyboard navigation, and local application ledger" width="100%">
   </a>
   <br><br>
-  <strong><a href="https://github.com/yinglongwu0222/boss-ultimate-quick-apply">BOSS直聘 Workflow Helper</a></strong> &nbsp;<code>v2.2.0</code>
+  <strong><a href="https://github.com/yinglongwu0222/boss-ultimate-quick-apply">BOSS直聘 Workflow Helper</a></strong> &nbsp;<a href="https://github.com/yinglongwu0222/boss-ultimate-quick-apply/releases/latest"><img src="https://img.shields.io/github/v/release/yinglongwu0222/boss-ultimate-quick-apply?style=flat-square&amp;label=&amp;color=57606a" alt="BOSS直聘 Workflow Helper latest release" align="absmiddle"></a>
   <br>
   Zero-flicker SPA workflow utility that suppresses repetitive confirmation modals, streamlines keyboard list navigation, filters inactive listings, and maintains a local application ledger.
 </td>
@@ -197,7 +197,7 @@ Differential Machine Learning framework in PyTorch (`Softplus` MLP trained in So
 | :--- | :--- |
 | **Quantitative Finance** | Stochastic Calculus · Derivatives Pricing & Greeks · Scrambled Sobol QMC · Extreme Value Theory · Actuarial Risk Modeling |
 | **Machine Learning & Data** | Python · PyTorch (`torch.autograd`, Differential ML) · XGBoost (Custom Objectives) · SHAP · scikit-learn · NumPy · SciPy · pandas |
-| **Native & Systems** | Swift 6 · AppKit · SwiftUI · Metal · AVFoundation · gRPC · C · Shell |
+| **Native & Systems** | Swift 6 · AppKit · SwiftUI · Metal / MetalFX · AVFoundation · gRPC · C · Shell |
 | **Browser Engineering** | Modern JavaScript · Pure DOM & Shadow DOM · Trusted Types / CSP-Safe Architecture · Dual-Stack SPA & API Interception |
 
 <br>
